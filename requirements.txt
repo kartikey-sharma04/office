@@ -1,0 +1,6 @@
+pymongo
+motor
+fastapi 
+motor 
+uvicorn 
+pydantic
